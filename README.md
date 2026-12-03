@@ -45,10 +45,3 @@ An end-to-end **Hospital Appointment Booking Application** built using **Microse
 | **Registry** | Docker Hub |
 
 ---
-
-## ⚙️ Setup Instructions
-
-### 🌀 Clone the Repository
-```bash
-git clone https://github.com/Navadeep1981/hospital-appointment-system.git
-cd hospital-appointment-system
